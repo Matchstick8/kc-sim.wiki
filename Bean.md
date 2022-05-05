@@ -1,0 +1,1 @@
+One of the two major fundamental particles in the kc-sim. They are used to bond [Wyrm](https://github.com/Matchstick8/kc-sim/wiki/Wyrm) together to create Components.
