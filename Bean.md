@@ -4,12 +4,12 @@ One of the two major fundamental particles in the kc-sim. They are used to bond 
 
 # Tri Bean
 Tri Beans have three vertices and sides. They bond using Polar Bonding, and their aurora and australis include:
-Aurora:
+### Aurora:
 - head (vertex)
 - luff (side)
 - leach (side)
 
-Australis
+### Australis
 - foot (side)
 - tack (vertex)
 - clew (vertex)
