@@ -2,7 +2,7 @@ Wyrms are one of the two major fundamental particles in the kc-sim, and can be d
 ### Chains of connected particles known as slices (grouped into splines), and categorised by average frequency.
 
 # Slices
-Slices are 0 dimension particles with two only properties: frequency, and position. They will bond on proximity with a slice of similar frequency, with *similar* defined using the sine function.
+Slices are 0 dimensional particles with two only properties: frequency, and position. They will bond on proximity with a slice of similar frequency, with *similar* defined using the sine function.
 
 # Splines
 Splines are collections of three slices bonded in a row, with the middle slice obtaining the average frequency of the two either side of it. The higher frequency slice (excluding the middle) is the aurora, and the lower frequency slice (excluding the middle) is the australis.
